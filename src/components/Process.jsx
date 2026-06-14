@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { UserCheck, FileText, Layout, Wrench, Key, Check } from 'lucide-react';
 
@@ -52,8 +52,6 @@ const steps = [
 
 export default function Process() {
   const [activeStep, setActiveStep] = useState(0);
-
-  const ActiveIcon = steps[activeStep].icon;
 
   return (
     <section id="process" className="py-24 bg-charcoal relative">

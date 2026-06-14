@@ -1,4 +1,4 @@
-import React, { useState, useRef } from 'react';
+import { useState, useRef } from 'react';
 import { IMAGES } from '../constants/images';
 
 export default function BeforeAfterSlider() {

@@ -1,4 +1,3 @@
-import React from 'react';
 import { ArrowUp, Compass } from 'lucide-react';
 
 const Instagram = ({ size = 16, ...props }) => (

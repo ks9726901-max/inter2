@@ -1,4 +1,3 @@
-import React from 'react';
 import { motion } from 'framer-motion';
 import { Home, Briefcase, ChefHat, Lightbulb, Box, RefreshCw, ArrowUpRight } from 'lucide-react';
 

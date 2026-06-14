@@ -1,8 +1,8 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { IMAGES } from '../constants/images';
 import BeforeAfterSlider from './BeforeAfterSlider';
-import { X, Calendar, MapPin, Layers, LayoutGrid, CheckCircle } from 'lucide-react';
+import { X, Calendar, MapPin, Layers, CheckCircle } from 'lucide-react';
 
 const categories = ['All', 'Living Room', 'Bedroom', 'Kitchen', 'Office'];
 
